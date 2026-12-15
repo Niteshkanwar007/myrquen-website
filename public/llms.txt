@@ -1,0 +1,32 @@
+# MYRQUEN
+
+> MYRQUEN is a contextual intelligence system for freelancers, agencies and business development professionals.
+
+## What it does
+
+MYRQUEN helps users examine client briefs, interpret stated requirements and possible decision signals, assess opportunity fit, identify questions and risks, and plan more relevant commercial responses.
+
+## How it works
+
+1. Examine the brief, client context and available information.
+2. Interpret requirements, implied needs, constraints and potential buying signals.
+3. Strategise what to address, clarify and how to position the response.
+4. Prepare a more relevant proposal or commercial response.
+
+## Who it is for
+
+- Freelancers assessing project opportunities.
+- Agencies qualifying inbound briefs and aligning responses with delivery capability.
+- Business development professionals structuring opportunity research and proposal strategy.
+
+## Product format
+
+The current product is supplied as a downloadable package for use with a compatible ChatGPT setup. Installation route and capabilities depend on the ChatGPT plan and package configuration. Confirm compatibility, licence, pricing and delivery arrangements with MYRQUEN before purchase.
+
+## Important limitations
+
+MYRQUEN does not guarantee proposal views, replies, clients, revenue or contract awards. Outcomes depend on the user's experience, profile, pricing, opportunity fit, quality of inputs and execution.
+
+## Official website
+
+https://myrquen-website.vercel.app/
