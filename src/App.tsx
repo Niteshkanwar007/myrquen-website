@@ -181,6 +181,10 @@ function App() {
       </header>
 
       <section className="hero" id="top">
+        <div className="sr-only">
+          <h1>MYRQUEN contextual intelligence for freelancers and agencies</h1>
+          <p>MYRQUEN helps freelancers, agencies and business development teams analyse client briefs, identify stated requirements and decision signals, assess opportunity fit, surface scope risks and shape more relevant proposals. The current product is a downloadable package for use with a compatible ChatGPT setup. Compatibility, installation, licensing and pricing are confirmed before purchase.</p>
+        </div>
         <div className="hero-copy">
           <div className="eyebrow"><span className="eyebrow-line" /> INTELLIGENCE FOR THE WORK BEHIND THE WIN</div>
           <h1>See beyond<br />the <span className="serif-word">brief.</span></h1>
@@ -253,6 +257,10 @@ function App() {
       </section>
 
       <section className="process-section" id="process">
+        <div className="sr-only">
+          <h2>How MYRQUEN works</h2>
+          <p>Examine the brief and available context, interpret requirements and possible decision signals, strategise what to address or clarify, then prepare a relevant commercial response.</p>
+        </div>
         <div className="section-shell">
           <div className="process-heading">
             <div>
@@ -284,6 +292,10 @@ function App() {
       </section>
 
       <section className="audience-section section-shell" id="audience">
+        <div className="sr-only">
+          <h2>MYRQUEN for freelancers, agencies and business development teams</h2>
+          <p>Freelancers can assess project fit and client priorities. Agencies can qualify incoming briefs and consider scope and delivery risks. Business development teams can structure opportunity research before preparing proposals.</p>
+        </div>
         <div className="section-kicker">03 / WHO IT'S FOR</div>
         <div className="audience-heading">
           <h2>Good work deserves<br />to be <span className="serif-word">understood.</span></h2>
